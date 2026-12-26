@@ -97,7 +97,7 @@ body.intro.starry #stars{opacity:1}
 <script type="application/json" id="data">
 {
   "penerima": "All Friends",
-  "pengirim": "Phanora ♡",
+  "pengirim": "Phanora",
   "pembuka": [
     "Halo! ",
     "Before this year slips away…",
@@ -342,7 +342,7 @@ function wish(){
 }
 function end(){
   stage = 'end'; finale = true; chime(); document.body.classList.add('done'); scene.remove(butterfly);
-  $('#title').replaceChildren(el('small','Happy New Year! ♡'), el('b', D.penerima));
+  $('#title').replaceChildren(el('small','Happy New Year!'), el('b', D.penerima));
   panel('There’s one more thing', 'A letter, sealed for you.', 'Open the letter', openLetter);
 }
 function paper(){
